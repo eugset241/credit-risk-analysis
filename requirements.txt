@@ -1,0 +1,8 @@
+# Versions used to validate the cleaned notebooks
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+scipy==1.17.0
+scikit-learn==1.8.0
+jupyter==1.1.1
+ipykernel==7.4.0
